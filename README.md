@@ -2,12 +2,8 @@
 
 A clean, modern **login page** concept designed for a fashion e-commerce storefront, built with **HTML5** and **CSS3**.
 
-## Live Demo
-- **GitHub Pages:** `https://<YOUR_USERNAME>.github.io/<YOUR_REPO_NAME>/`
-
 ## Preview
-![Fashion Site Login Preview]![Uploading image.png…]()
-
+![Login Page Preview](./preview.png)
 
 ## Features
 
